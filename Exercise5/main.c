@@ -10,8 +10,8 @@
 #include "pico/time.h"
 
 #define I2C_PORT            i2c0
-#define I2C_SDA_PIN         4
-#define I2C_SCL_PIN         5
+#define I2C_SDA_PIN         8
+#define I2C_SCL_PIN         9
 #define I2C_BAUD_RATE       400000
 
 #define EEPROM_ADDR         0x50
@@ -23,8 +23,8 @@
 #define LOG_MAX_ENTRIES     32u
 #define LOG_MAX_STR_LEN     61u
 
-static const uint LED_PINS[3] = {22, 21, 20};
-static const uint SW_PINS[3]  = {2, 3, 4};
+static const uint LED_PINS[3] = {20, 21, 22};
+static const uint SW_PINS[3]  = {10, 11, 12};
 
 #define DEBOUNCE_US         50000u
 #define WRITE_CYCLE_MS      5u
