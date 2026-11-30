@@ -36,7 +36,7 @@ typedef struct button {
 #define STATE_ADDRESS ((uint16_t) (EEPROM_SIZE - sizeof(ledstate)))
 
 static const uint led_pins[LED_COUNT] = {22, 21, 20};
-static const uint button_pins[LED_COUNT] = {9, 8, 9};
+static const uint button_pins[LED_COUNT] = {7, 8, 9};
 
 static void set_led_state(ledstate *ls, uint8_t value) {
     ls->state = value;
